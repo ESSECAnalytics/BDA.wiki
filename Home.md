@@ -1,1 +1,25 @@
-Welcome to the BDA wiki!
+## Git/GitHub ressources
+
+##### Download Git
+[Windows, MacOS, Linux](https://git-scm.com/downloads)
+
+##### Learn Git
+[Simple and interactive Git tutorial (beginner)](https://try.github.io/levels/1/challenges/1) (**RECOMMENDED**)  
+[Learn Git (Intermediate)](https://www.atlassian.com/git/tutorials/what-is-version-control)  
+[Pro Git book (Difficult)](https://git-scm.com/book/en/v2/) (To master Git)  
+
+##### Learn GitHub
+[GitHub 101: Introduction to GitHub](https://services.github.com/on-demand/intro-to-github/)  
+[GitHub 102: Using GitHub Desktop](https://services.github.com/on-demand/github-desktop/) (If you want to use it with a graphical user interface)  
+[GitHub 103: Using the Command Line](https://services.github.com/on-demand/github-cli/) (If you think the shell is the most beautiful piece of software in a computer :smile:)  
+
+##### Cheatcheet
+[Git Cheatsheet (EN)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)  
+[Git Cheatsheet (FR)](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)  
+
+##### GUI Software
+[GitHub Desktop](https://desktop.github.com/)  
+[SourceTree](https://www.sourcetreeapp.com/)  
+
+## R ressources
+
