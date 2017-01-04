@@ -23,3 +23,7 @@
 
 ## R ressources
 
+##### Using Git/GitHub with RStudio
+[Using Version Control with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN)  
+[Using GitHub with R and RStudio](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)  
+
