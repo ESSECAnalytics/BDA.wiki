@@ -21,6 +21,9 @@
 [GitHub Desktop](https://desktop.github.com/)  
 [SourceTree](https://www.sourcetreeapp.com/)  
 
+##### GitHub Student Pack
+[Student Developer Pack](https://education.github.com/pack) (Unlimited GitHub private repositories, and many discounts. Server DigitalOcean, credit AWS, Udacity Nanodegree...)  
+
 ## R ressources
 
 ##### Using Git/GitHub with RStudio
