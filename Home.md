@@ -4,7 +4,7 @@
 [Windows, MacOS, Linux](https://git-scm.com/downloads)
 
 ##### Learn Git
-[Simple and interactive Git tutorial (beginner)](https://try.github.io/levels/1/challenges/1) (**RECOMMENDED**)  
+[Simple and interactive Git tutorial (beginner)](https://try.github.io/levels/1/challenges/1) (_RECOMMENDED_)  
 [Learn Git (Intermediate)](https://www.atlassian.com/git/tutorials/what-is-version-control)  
 [Pro Git book (Difficult)](https://git-scm.com/book/en/v2/) (To master Git)  
 
