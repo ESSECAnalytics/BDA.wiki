@@ -30,3 +30,11 @@
 [Using Version Control with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN)  
 [Using GitHub with R and RStudio](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)  
 
+## Machine Learning and Computer Science
+
+**Machine Learning**
+[Very simple introduction to Machine Learning](https://ml.berkeley.edu/blog/2016/11/06/tutorial-1/) (The second part is [here](https://ml.berkeley.edu/blog/2016/12/24/tutorial-2/))  
+[Stanford's Machine Learning Course by Andrew Ng](https://www.coursera.org/learn/machine-learning) (The most famous MOOC about Machine Learning by the creator of Google Brain. Andrew Ng's course notes can be found [here](http://cs229.stanford.edu/materials.html))  
+
+**Computer Science**
+[Harvard's Introduction to Computer Science Course by David Malan](https://cs50.harvard.edu/) (the most famous CS course on the internet. It will give you the basis of Computer Science)  
