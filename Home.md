@@ -6,12 +6,12 @@
 
 ##### Get Started with R
 
-**MOOC**  
+- MOOC  
 [Introduction to R for Data Science - Microsoft](https://www.edx.org/course/introduction-r-programming-microsoft-dat204x-0) - This introduction to R programming will help you master the basics of R. In seven sections, you will cover its basic syntax, making you ready to undertake your own first data analysis using R.  
 [Statistics and R - Harvard](https://www.edx.org/course/statistics-r-harvardx-ph525-1x) - You will learn the basics of statistical inference in order to understand and compute p-values and confidence intervals, while analyzing data with R. It provides R programming examples in a way that will help you make the connection between concepts and implementation. Problem sets requiring R programming will be used to test understanding and ability to implement basic data analyses. You will use visualization techniques to explore new data sets and determine the most appropriate approach. It will describe robust statistical techniques as alternatives when data do not fit assumptions required by the standard approaches. By using R scripts to analyze data, you will learn the basics of conducting reproducible research.  
-[Strategic Business Analytics Specialization](https://www.coursera.org/learn/strategic-business-analytics/) - Our specialization on Coursera. This is the fundamentals of what we'll during the Chair. If you complete the specialization, you'll have a head-start on the training!  
+[Strategic Business Analytics Specialization - ESSEC](https://www.coursera.org/learn/strategic-business-analytics/) - Our specialization on Coursera. This is the fundamentals of what we'll during the Chair. If you complete the specialization, you'll have a head-start on the training!  
 
-**Books**  
+- Books  
 [R Cookbook](http://www.cookbook-r.com/) - The goal of the cookbook is to provide solutions to common tasks and problems in analyzing data. Most of the R code in the cookbook can be copied and pasted into the R command window if you want to see them in action.
 
 ## Git/GitHub resources
@@ -20,7 +20,7 @@
 [Windows, MacOS, Linux](https://git-scm.com/downloads)
 
 ##### Learn Git
-[Simple and interactive Git tutorial (beginner)](https://try.github.io/levels/1/challenges/1) (_RECOMMENDED_)  
+[Try Git in 15min (Beginner)](https://try.github.io/levels/1/challenges/1) - Very simple and interactive (_RECOMMENDED_)  
 [Learn Git (Intermediate)](https://www.atlassian.com/git/tutorials/what-is-version-control)  
 [Pro Git book (Difficult)](https://git-scm.com/book/en/v2/) - To master Git
 
@@ -38,7 +38,7 @@
 [SourceTree](https://www.sourcetreeapp.com/)  
 
 ##### GitHub Student Pack
-[Student Developer Pack](https://education.github.com/pack) - Unlimited GitHub private repositories, and many discounts (DigitalOcean server, credit Amazon Cloud, Udacity Nanodegree...)
+[Student Developer Pack](https://education.github.com/pack) - Unlimited GitHub private repositories, and many discounts (DigitalOcean server, Amazon Cloud credits, Udacity Nanodegree...)
 
 ##### Using Git/GitHub with RStudio
 [Using Version Control with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN)  
@@ -47,7 +47,7 @@
 ## Machine Learning and Computer Science
 
 **Machine Learning**  
-[Very simple introduction to Machine Learning](https://ml.berkeley.edu/blog/2016/11/06/tutorial-1/) - Two very simple articles to understand Machine Learning (The second part is [here](https://ml.berkeley.edu/blog/2016/12/24/tutorial-2/))  
+[Very simple introduction to Machine Learning](https://ml.berkeley.edu/blog/2016/11/06/tutorial-1/) - Two very simple articles to understand Machine Learning (the second part is [here](https://ml.berkeley.edu/blog/2016/12/24/tutorial-2/))  
 [Stanford's Machine Learning Course by Andrew Ng](https://www.coursera.org/learn/machine-learning) - The most famous MOOC about Machine Learning by the creator of Google Brain (Deep Learning). Andrew Ng's course notes can be found [here](http://cs229.stanford.edu/materials.html)  
 
 **Computer Science**  
