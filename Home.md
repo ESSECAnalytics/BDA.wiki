@@ -44,7 +44,7 @@
 [Using Version Control with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN)  
 [Using GitHub with R and RStudio](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)  
 
-## Machine Learning and Computer Science
+## Machine Learning and Computer Science resources
 
 **Machine Learning**  
 [Very simple introduction to Machine Learning](https://ml.berkeley.edu/blog/2016/11/06/tutorial-1/) - Two very simple articles to understand Machine Learning (the second part is [here](https://ml.berkeley.edu/blog/2016/12/24/tutorial-2/))  
