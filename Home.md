@@ -20,12 +20,13 @@
 [Windows, MacOS, Linux](https://git-scm.com/downloads)
 
 ##### Learn Git
-[Try Git in 15min (Beginner)](https://try.github.io/levels/1/challenges/1) - Very simple and interactive (_RECOMMENDED_)  
+[Try Git in 15min (Beginner)](https://try.github.io/levels/1/challenges/1) - Very simple and interactive. It helps you understanding how GitHub works (_RECOMMENDED_)  
 [Learn Git (Intermediate)](https://www.atlassian.com/git/tutorials/what-is-version-control)  
-[Pro Git book (Difficult)](https://git-scm.com/book/en/v2/) - To master Git
+[Pro Git book (Difficult)](https://git-scm.com/book/en/v2/)- To master Git
 
 ##### Learn GitHub
-[GitHub 101: Introduction to GitHub](https://services.github.com/on-demand/intro-to-github/)  
+[GitHub 101: Introduction to GitHub](https://services.github.com/on-demand/intro-to-github/) (_RECOMMENDED_)  
+[GitHub Flow](https://guides.github.com/introduction/flow/) - Understanding the Git Flow is essential if you want to understand how working with GitHub means (_RECOMMENDED_)  
 [GitHub 102: Using GitHub Desktop](https://services.github.com/on-demand/github-desktop/) - If you want to use it with a graphical user interface  
 [GitHub 103: Using the Command Line](https://services.github.com/on-demand/github-cli/) - If you think the shell is the most beautiful piece of software in a computer :smile:  
 
