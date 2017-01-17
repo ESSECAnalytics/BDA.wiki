@@ -42,8 +42,9 @@
 [Student Developer Pack](https://education.github.com/pack) - Unlimited GitHub private repositories, and many discounts (DigitalOcean server, Amazon Cloud credits, Udacity Nanodegree...)
 
 ##### Using Git/GitHub with RStudio
+[Happy Git with R](http://happygitwithr.com/)  
 [Using Version Control with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN)  
-[Using GitHub with R and RStudio](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)  
+[Using GitHub with R and RStudio](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)
 
 ## Machine Learning and Computer Science resources
 
