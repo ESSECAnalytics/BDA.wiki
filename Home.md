@@ -19,6 +19,9 @@
 ##### Download Git
 [Windows, MacOS, Linux](https://git-scm.com/downloads)
 
+##### Getting Started
+[Git and GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/)
+
 ##### Learn Git
 [Try Git in 15min (Beginner)](https://try.github.io/levels/1/challenges/1) - Very simple and interactive. It helps you understanding how GitHub works (_RECOMMENDED_)  
 [Learn Git (Intermediate)](https://www.atlassian.com/git/tutorials/what-is-version-control)  
